@@ -1,4 +1,4 @@
-import { noteImportDe } from "./note-import";
+import { noteImportDe } from "./note-import/de";
 import { memoTemplateSeedTranslations } from "../memo-template-seeds";
 
 // Shared by the PWA and native mobile clients.
@@ -1127,6 +1127,7 @@ export const de = {
     }
   },
   "notebookPane": {
+    sharedWithMe: "Für mich freigegeben",
     "notebooks": "Notizbücher",
     "workspaceFallback": "Edge-Notizen-Arbeitsbereich",
     "backToList": "Zurück zur Notizliste",
@@ -1345,6 +1346,7 @@ export const de = {
       }
     },
     "imageCompressionTitle": "Notizbilder komprimieren",
+    "imageCompressionDescription": "Große Bilder vor dem Hochladen in WebP umwandeln, dabei die Breite langer Screenshots erhalten und kleine oder animierte Bilder überspringen. Deaktivieren, um Originale zu behalten.",
     "imageCompressionAria": "Notizbilder komprimieren",
     "showDescendantNotesTitle": "Notizen aus Unter-Notizbüchern anzeigen",
     "showDescendantNotesAria": "Notizen aus Unter-Notizbüchern in übergeordneten Notizbüchern anzeigen",
@@ -2359,7 +2361,6 @@ export const de = {
     "imageBuildSource": "Image-Build-Quelle",
     "containerImageSources": {
       "official-ghcr": "GitHub Container Registry (GHCR)",
-      "official-cn-mirror": "Offizieller Festlandchina-Mirror",
       "custom": "Benutzerdefiniertes Image",
       "unknown": "Unbekannt"
     },
@@ -2909,6 +2910,7 @@ export const de = {
     "title": "Anhang-Manager",
     "fileCount": "{{count}} Dateien",
     "imageCount": "{{count}} Bilder",
+    "showingRecentCount": "Neueste {{count}} angezeigt",
     "filters": {
       "all": "Alle",
       "image": "Bilder",
@@ -3448,6 +3450,25 @@ export const de = {
     "homepageSelected": "Ausgewählte Startseite"
   },
   "sharing": {
+    publicTab: "Öffentlicher Link",
+    internalTab: "Für Benutzer freigeben",
+    internalTitle: "Interne Schreibschutz-Freigabe",
+    internalMemoHint: "Ausgewählte Benutzer dieser Instanz können diese Notiz und Anhänge schreibgeschützt ansehen.",
+    internalNotebookHint: "Ausgewählte Benutzer dieser Instanz können dieses Notizbuch (inkl. Unter-Notizbücher) und Notizen schreibgeschützt ansehen.",
+    internalSearchPlaceholder: "Benutzer- oder Anzeigenamen suchen",
+    internalAddAction: "Freigeben",
+    internalNoRecipients: "Keine anderen aktiven Benutzer zum Freigeben verfügbar.",
+    internalNoMatches: "Keine passenden Benutzer gefunden.",
+    internalSharedUsersTitle: "Freigegeben für",
+    internalEmpty: "Noch für keine Benutzer freigegeben.",
+    internalReadOnlyBadge: "Schreibgeschützt",
+    internalRevoke: "Entfernen",
+    internalShareFailed: "Interne Freigabe konnte nicht aktualisiert werden.",
+    sharedWithMeEmpty: "Es wurden noch keine Notizen für dich freigegeben.",
+    sharedWithMeOffline: "„Für mich freigegeben“ ist nur online im Schreibschutzmodus verfügbar.",
+    sharedWithMeOwner: "Von {{owner}}",
+    sharedWithMeReadOnlyHint: "Schreibgeschützte Freigabe. Bearbeitung und lokale Offline-Synchronisierung sind deaktiviert.",
+    sharedWithMeNotebooksAll: "Alle",
     "individual": "Link zu einzelner Notiz",
     "createIndividual": "Link zu einzelner Notiz erstellen",
     "qrCode": "QR-Code",
@@ -3623,6 +3644,9 @@ export const de = {
     "codeBlock": "Codeblock",
     "copyCode": "Code kopieren",
     "copyCodeLineHint": "{{shortcut}} kopiert die aktuelle Zeile",
+    "codeBlockActions": "Codeblock-Aktionen",
+    "syncCodeLanguageAll": "Sprache auf alle Codeblöcke anwenden",
+    "syncCodeLanguagePlaintext": "Sprache nur auf Klartextblöcke anwenden",
     "codeCopied": "Kopiert",
     "codeCopyFailed": "Kopieren fehlgeschlagen",
     "codeLanguage": "Codesprache",

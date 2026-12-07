@@ -1,4 +1,4 @@
-import { noteImportRu } from "./note-import";
+import { noteImportRu } from "./note-import/ru";
 import { memoTemplateSeedTranslations } from "../memo-template-seeds";
 
 // Shared by the PWA and native mobile clients.
@@ -988,6 +988,7 @@ export const ru = {
     },
   },
   notebookPane: {
+    sharedWithMe: "Доступные мне",
     notebooks: "Блокноты",
     workspaceFallback: "Рабочее пространство заметок",
     backToList: "К списку заметок",
@@ -1206,6 +1207,7 @@ export const ru = {
       },
     },
     imageCompressionTitle: "Сжимать изображения в заметках",
+    imageCompressionDescription: "Конвертировать большие изображения в WebP перед загрузкой, сохраняя ширину длинных скриншотов и пропуская небольшие или анимированные файлы. Отключите, чтобы всегда сохранять оригиналы.",
     imageCompressionAria: "Сжимать изображения в заметках",
     showDescendantNotesTitle: "Показывать заметки из вложенных блокнотов",
     showDescendantNotesAria: "Показывать в родительском блокноте заметки из вложенных блокнотов",
@@ -2210,7 +2212,6 @@ export const ru = {
     imageBuildSource: "Источник сборки образа",
     containerImageSources: {
       "official-ghcr": "GitHub Container Registry (GHCR)",
-      "official-cn-mirror": "Официальное зеркало для материкового Китая",
       custom: "Пользовательский образ",
       unknown: "Неизвестно",
     },
@@ -2723,6 +2724,7 @@ export const ru = {
     title: "Менеджер вложений",
     fileCount: "Файлов: {{count}}",
     imageCount: "Изображений: {{count}}",
+    showingRecentCount: "Показаны последние: {{count}}",
     filters: {
       all: "Все",
       image: "Изображения",
@@ -3261,6 +3263,25 @@ export const ru = {
     homepageSelected: "Выбранная главная",
   },
   sharing: {
+    publicTab: "Публичная ссылка",
+    internalTab: "Доступ пользователям",
+    internalTitle: "Внутренний доступ только для чтения",
+    internalMemoHint: "Выбранные пользователи этого инстанса смогут просматривать заметку и её вложения только для чтения.",
+    internalNotebookHint: "Выбранные пользователи этого инстанса смогут просматривать блокнот (включая вложенные) и заметки только для чтения.",
+    internalSearchPlaceholder: "Поиск по логину или имени",
+    internalAddAction: "Поделиться",
+    internalNoRecipients: "Нет других активных пользователей для предоставления доступа.",
+    internalNoMatches: "Подходящие пользователи не найдены.",
+    internalSharedUsersTitle: "Доступ открыт",
+    internalEmpty: "Доступ пока никому не предоставлен.",
+    internalReadOnlyBadge: "Только чтение",
+    internalRevoke: "Удалить",
+    internalShareFailed: "Не удалось обновить настройки внутреннего доступа.",
+    sharedWithMeEmpty: "Вам пока не предоставили доступ ни к одной заметке.",
+    sharedWithMeOffline: "Раздел «Доступные мне» работает только онлайн в режиме чтения.",
+    sharedWithMeOwner: "От {{owner}}",
+    sharedWithMeReadOnlyHint: "Заметка открыта только для чтения. Редактирование и офлайн-синхронизация отключены.",
+    sharedWithMeNotebooksAll: "Все",
     individual: "Ссылка на отдельную заметку",
     createIndividual: "Создать ссылку на заметку",
     qrCode: "QR-код",
@@ -3438,6 +3459,9 @@ export const ru = {
     codeBlock: "Блок кода",
     copyCode: "Копировать код",
     copyCodeLineHint: "{{shortcut}} копирует текущую строку",
+    codeBlockActions: "Действия с блоком кода",
+    syncCodeLanguageAll: "Применить язык ко всем блокам кода",
+    syncCodeLanguagePlaintext: "Применить язык только к блокам обычного текста",
     codeCopied: "Скопировано",
     codeCopyFailed: "Не удалось скопировать",
     codeLanguage: "Язык кода",

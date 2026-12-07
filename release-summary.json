@@ -1,32 +1,32 @@
 {
-  "version": "2.40.0",
+  "version": "2.45.0",
   "changes": {
     "en-US": [
-      "Added resumable 5 MB multipart uploads for large attachments with server-side upload status queries, persistent desktop staged upload recovery, and byte-level progress and server completion confirmation in the desktop sync bar and details dialog.",
-      "Improved mobile attachment downloads and sharing with live progress, cancellation, a 500 MB local LRU cache with a Settings clear action, user-friendly error messages instead of raw native exceptions, and expanded media and document MIME mappings.",
-      "Streamlined the \"Import from other apps\" dialog with a \"Local files\" group, added Markdown and spreadsheet source icons, clarified that each imported worksheet creates a table note, and skipped invalid attachments by default during imports.",
-      "Fixed Evernote import failing to recognize legacy -en-codeblock markers from older Evernote clients so code blocks import as fenced blocks instead of plain paragraphs. Thanks to @jayhemnani9910 (#969).",
-      "Prewarmed and periodically refreshed the cached plugin marketplace catalog for faster loading, and added automatic licenseSpdx and sourceRevision detection during community plugin submission prechecks.",
-      "Widened spacing and the hover trigger area on the collapsed note outline rail on Web and desktop for easier navigation and expansion.",
-      "Fixed the note editor keeping temporary local upload previews visible when remote image loading fails."
+      "Streamlined external connector onboarding and sync feedback with automatic credential verification, safe first-time pull sync, result jump links, and an icon-only editor header connector button; Email IMAP connectors now run on desktop only.",
+      "Fixed Markdown normalization when pulling notes from Notion and Feishu Docs by cleaning Notion empty-block tags, decoding Feishu-encoded links, and stripping duplicate leading titles.",
+      "Unified note image compression across Web, desktop, Android, and iOS to convert large images to WebP while preserving long-screenshot and wide-diagram readability, skipping small and animated images, and adding a setting description.",
+      "Aligned Android and iOS blockquote card styling and reading typography with the desktop editor.",
+      "Fixed the Web Clipper extension not clamping overly long X post titles to the API length limit when saving tweets. Thanks to @qq2514568380 (#975).",
+      "Added a 'Buy the author a coffee' sponsor link in Settings.",
+      "Removed Tencent Cloud TCR/COS Docker mirror support and the --mirror installer flag, standardizing official container distribution on ghcr.io/tianma-if/edgeever; existing --mirror tcr deployments can switch to GHCR following the Docker deployment guide."
     ],
     "zh-CN": [
-      "大附件上传支持 5 MB 分片断点续传，服务端新增上传状态查询，桌面端托管暂存大文件并在同步栏与详情弹窗中展示字节级续传进度与完成确认反馈。",
-      "移动端附件下载与分享新增实时进度、取消操作、500 MB 本地 LRU 缓存复用及设置页缓存清理入口，同时屏蔽底层异常原文并补全常见音视频与办公文档 MIME 映射。",
-      "优化「从其他应用导入」界面与本地文件分组展示，新增 Markdown 与电子表格文件图标，明确电子表格按工作表生成多维表格笔记的提示，并在导入时默认跳过无效附件以减少中断。",
-      "修复印象笔记导入无法识别旧版客户端单短横线代码块标记（-en-codeblock）导致代码块退化为普通段落的问题。感谢 @jayhemnani9910（#969）。",
-      "优化插件市场加载体验，启动时预热本地缓存目录并定期后台刷新；社区插件提交预检支持自动填充许可证 SPDX 标识与源码提交哈希。",
-      "优化 Web 与桌面端折叠状态下的笔记目录导轨间距并加宽悬停触发区域，提升浏览与展开手感。",
-      "修复编辑器图片远端加载失败时未及时释放本地临时上传预览的问题。"
+      "优化外部连接器首次配置与同步体验：保存凭证后自动验证授权，配置规则后自动执行安全首次拉取并提供同步结果反馈与跳转；编辑器顶栏连接器按钮改为紧凑图标样式；同时明确邮箱 IMAP 连接器仅在桌面端运行。",
+      "修复从 Notion 和飞书文档拉取笔记时的 Markdown 格式问题，自动清理 Notion 空块占位标签、解码飞书编码链接并移除重复首行标题。",
+      "统一 Web、桌面端、Android 与 iOS 端的笔记图片压缩策略：上传大图前自动转为 WebP，按宽高比保护长截图与宽图的文字清晰度，并跳过小图与动图；设置页新增压缩说明。",
+      "统一 Android 与 iOS 端引用块卡片样式及正文阅读排版，与桌面端视觉体验保持一致。",
+      "修复浏览器剪藏插件保存 X 帖子时未裁剪超长标题导致超出接口长度限制的问题。感谢 @qq2514568380（#975）。",
+      "设置页新增「请作者喝一杯咖啡」赞助入口。",
+      "移除腾讯云 TCR / COS Docker 镜像源及安装脚本 --mirror 选项，官方镜像统一通过 ghcr.io/tianma-if/edgeever 分发；此前使用 --mirror tcr 部署的用户可按 Docker 部署文档切换回 GHCR。"
     ],
     "ja": [
-      "大容量添付ファイルの 5 MB 分割レジュームアップロードに対応し、サーバー側のアップロード状態照会とデスクトップ版でのバイト単位の進捗・完了確認表示を追加しました。",
-      "モバイル版の添付ファイルダウンロード・共有にリアルタイム進捗表示、キャンセル機能、500 MB のローカル LRU キャッシュと設定画面からのキャッシュ削除を追加し、エラー表示と MIME マッピングを改善しました。",
-      "「他のアプリからインポート」画面を整理して「ローカルファイル」グループや Markdown・スプレッドシートのアイコンを追加し、ワークシートごとにテーブルノートを作成する説明を明確化するとともに、無効な添付ファイルを既定でスキップするようにしました。",
-      "旧バージョンの Evernote クライアントのコードブロック表記（-en-codeblock）をインポート時に正しくコードブロックとして認識するよう修正しました（@jayhemnani9910、#969）。",
-      "プラグインマーケットプレイスのカタログキャッシュを事前読み込み・定期更新して表示を高速化し、コミュニティプラグイン申請時の事前チェックでライセンス SPDX とソースリビジョンを自動補完するようにしました。",
-      "Web・デスクトップ版で折りたたみ時のノート目次レールの間隔とホバー判定領域を広げ、操作性を改善しました。",
-      "エディターでリモート画像の読み込みに失敗した際、一時的なアップロードプレビューが解除されない問題を修正しました。"
+      "外部コネクタの初回設定と同期体験を改善し、認証情報の自動検証、安全な初回プル同期、結果フィードバック、エディタヘッダーのアイコン表示に対応しました。メール IMAP コネクタはデスクトップ版専用となります。",
+      "Notion と Feishu Docs から取得したノートの Markdown 正規化を修正し、空ブロックタグの除去、エンコード済みリンクの復号、重複タイトルの削除に対応しました。",
+      "Web・デスクトップ・Android・iOS でノート画像圧縮ポリシーを統一し、大きな画像を WebP に変換しつつ縦長スクリーンショットの可読性を維持し、小画像や動画像をスキップするようにしました。",
+      "Android と iOS の引用カードスタイルと本文タイポグラフィをデスクトップ版と統一しました。",
+      "Web Clipper 拡張機能で X 投稿を保存する際、長すぎるタイトルが API の文字数制限内に切り詰められない問題を修正しました（@qq2514568380、#975）。",
+      "設定画面に「作者にコーヒーをおごる」スポンサーリンクを追加しました。",
+      "Tencent Cloud TCR/COS の Docker ミラー対応と --mirror オプションを廃止し、公式イメージ配布を ghcr.io/tianma-if/edgeever に統一しました。"
     ]
   }
 }

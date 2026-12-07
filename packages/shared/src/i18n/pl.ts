@@ -1,4 +1,4 @@
-import { noteImportPl } from "./note-import";
+import { noteImportPl } from "./note-import/pl";
 import { memoTemplateSeedTranslations } from "../memo-template-seeds";
 
 // Shared by the PWA and native mobile clients.
@@ -977,6 +977,7 @@ export const pl = {
     },
   },
   notebookPane: {
+    sharedWithMe: "Udostępnione dla mnie",
     notebooks: "Notatniki",
     workspaceFallback: "Obszar roboczy notatek Edge",
     backToList: "Wróć do listy notatek",
@@ -1195,6 +1196,7 @@ export const pl = {
       },
     },
     imageCompressionTitle: "Kompresuj obrazy w notatkach",
+    imageCompressionDescription: "Konwertuj duże obrazy do WebP przed przesłaniem, zachowując szerokość długich zrzutów ekranu i pomijając małe lub animowane obrazy. Wyłącz, aby zawsze zachowywać oryginały.",
     imageCompressionAria: "Kompresuj obrazy w notatkach",
     showDescendantNotesTitle: "Pokazuj notatki z podnotatników",
     showDescendantNotesAria: "Pokazuj notatki z podnotatników w notatnikach nadrzędnych",
@@ -2199,7 +2201,6 @@ export const pl = {
     imageBuildSource: "Źródło budowy obrazu",
     containerImageSources: {
       "official-ghcr": "GitHub Container Registry (GHCR)",
-      "official-cn-mirror": "Oficjalny mirror dla Chin kontynentalnych",
       custom: "Własny obraz",
       unknown: "Nieznane",
     },
@@ -2712,6 +2713,7 @@ export const pl = {
     title: "Menedżer załączników",
     fileCount: "Pliki: {{count}}",
     imageCount: "Obrazy: {{count}}",
+    showingRecentCount: "Wyświetlono najnowsze: {{count}}",
     filters: {
       all: "Wszystkie",
       image: "Obrazy",
@@ -3250,6 +3252,25 @@ export const pl = {
     homepageSelected: "Wybrana strona główna",
   },
   sharing: {
+    publicTab: "Link publiczny",
+    internalTab: "Udostępnij użytkownikom",
+    internalTitle: "Wewnętrzne udostępnianie tylko do odczytu",
+    internalMemoHint: "Wybrani użytkownicy tej instancji mogą przeglądać tę notatkę i jej załączniki w trybie tylko do odczytu.",
+    internalNotebookHint: "Wybrani użytkownicy tej instancji mogą przeglądać ten notatnik (wraz z podnotatnikami) i notatki w trybie tylko do odczytu.",
+    internalSearchPlaceholder: "Szukaj nazwy użytkownika lub wyświetlanej",
+    internalAddAction: "Udostępnij",
+    internalNoRecipients: "Brak innych aktywnych użytkowników do udostępnienia.",
+    internalNoMatches: "Nie znaleziono pasujących użytkowników.",
+    internalSharedUsersTitle: "Udostępniono dla",
+    internalEmpty: "Jeszcze nikomu nie udostępniono.",
+    internalReadOnlyBadge: "Tylko do odczytu",
+    internalRevoke: "Usuń",
+    internalShareFailed: "Nie udało się zaktualizować ustawień udostępniania wewnętrznego.",
+    sharedWithMeEmpty: "Żadne notatki nie zostały Ci jeszcze udostępnione.",
+    sharedWithMeOffline: "Sekcja „Udostępnione dla mnie” działa wyłącznie online w trybie tylko do odczytu.",
+    sharedWithMeOwner: "Od {{owner}}",
+    sharedWithMeReadOnlyHint: "Notatka tylko do odczytu. Edycja i lokalna synchronizacja offline są wyłączone.",
+    sharedWithMeNotebooksAll: "Wszystkie",
     individual: "Link do pojedynczej notatki",
     createIndividual: "Utwórz link do pojedynczej notatki",
     qrCode: "Kod QR",
@@ -3427,6 +3448,9 @@ export const pl = {
     codeBlock: "Blok kodu",
     copyCode: "Kopiuj kod",
     copyCodeLineHint: "{{shortcut}} kopiuje bieżący wiersz",
+    codeBlockActions: "Akcje bloku kodu",
+    syncCodeLanguageAll: "Zastosuj język do wszystkich bloków kodu",
+    syncCodeLanguagePlaintext: "Zastosuj język tylko do bloków zwykłego tekstu",
     codeCopied: "Skopiowano",
     codeCopyFailed: "Nie udało się skopiować",
     codeLanguage: "Język kodu",

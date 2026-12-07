@@ -1,5 +1,5 @@
 import { errorScreensEnUS } from "./error-screens-en-US";
-import { noteImportEnUS } from "./note-import";
+import { noteImportEnUS } from "./note-import/en-US";
 import { memoTemplateSeedTranslations } from "../memo-template-seeds";
 
 // Shared by the PWA and native mobile clients.
@@ -969,6 +969,7 @@ export const enUS = {
     },
   },
   notebookPane: {
+    sharedWithMe: "Shared with me",
     notebooks: "Notebooks",
     workspaceFallback: "Edge notes workspace",
     backToList: "Back to note list",
@@ -1187,6 +1188,7 @@ export const enUS = {
       },
     },
     imageCompressionTitle: "Compress note images",
+    imageCompressionDescription: "Convert large images to WebP before upload while preserving long-screenshot width and skipping small or animated images. Turn off to always keep originals.",
     imageCompressionAria: "Compress note images",
     showDescendantNotesTitle: "Show notes from sub-notebooks",
     showDescendantNotesAria: "Show notes from sub-notebooks in parent notebooks",
@@ -2191,7 +2193,6 @@ export const enUS = {
     imageBuildSource: "Image build source",
     containerImageSources: {
       "official-ghcr": "GitHub Container Registry (GHCR)",
-      "official-cn-mirror": "Official mainland China mirror",
       custom: "Custom image",
       unknown: "Unknown",
     },
@@ -2704,6 +2705,7 @@ export const enUS = {
     title: "Attachment manager",
     fileCount: "{{count}} files",
     imageCount: "{{count}} images",
+    showingRecentCount: "Showing latest {{count}}",
     filters: {
       all: "All",
       image: "Images",
@@ -3243,6 +3245,25 @@ export const enUS = {
     homepageSelected: "Selected homepage",
   },
   sharing: {
+    publicTab: "Public link",
+    internalTab: "Share with users",
+    internalTitle: "Internal read-only sharing",
+    internalMemoHint: "Selected users on this instance can view this note and its attachments in read-only mode.",
+    internalNotebookHint: "Selected users on this instance can view this notebook (including sub-notebooks) and its notes in read-only mode.",
+    internalSearchPlaceholder: "Search username or display name",
+    internalAddAction: "Share",
+    internalNoRecipients: "No other active users available to share with.",
+    internalNoMatches: "No matching users found.",
+    internalSharedUsersTitle: "Shared with",
+    internalEmpty: "Not shared with any users yet.",
+    internalReadOnlyBadge: "Read-only",
+    internalRevoke: "Remove",
+    internalShareFailed: "Could not update internal share settings. Please try again.",
+    sharedWithMeEmpty: "No notes have been shared with you yet.",
+    sharedWithMeOffline: "\"Shared with me\" is online read-only and unavailable while offline.",
+    sharedWithMeOwner: "From {{owner}}",
+    sharedWithMeReadOnlyHint: "Shared in read-only mode. Editing and local offline sync are disabled.",
+    sharedWithMeNotebooksAll: "All shared",
     individual: "Individual note link",
     createIndividual: "Create individual note link",
     qrCode: "QR code",
@@ -3420,6 +3441,9 @@ export const enUS = {
     codeBlock: "Code block",
     copyCode: "Copy code",
     copyCodeLineHint: "{{shortcut}} copies the current line",
+    codeBlockActions: "Code block actions",
+    syncCodeLanguageAll: "Apply language to all code blocks",
+    syncCodeLanguagePlaintext: "Apply language to plain text blocks only",
     codeCopied: "Copied",
     codeCopyFailed: "Copy failed",
     codeLanguage: "Code language",
